@@ -1,4 +1,3 @@
-*** Updated as of EntityManager v5.4**
 ==  EntityManager Permissions ==
 === **General Permissions** ===
 |**Permission**|**Description**|
@@ -12,6 +11,7 @@
 |entitymanager.interact.enchant|Allows player to enchant in a enchantment table, if it's blocked in config|
 |entitymanager.interact.anvil|Allows player to enchant items in an anvil, if it's blocked in config|
 |entitymanager.death.keepexp|If player has this permission, or it's enabled in config.. they will keep their xp upon respawn|
+|entitymanager.create.portal|Allows player to bypass config if portal creation is disabled|
 |entitymanager.death.keepitems|If player has this permission, or it's enabled in config.. they will keep their items upon respawn|
 === ** Commands permissions** ===
 |**Command**|**Permission**|

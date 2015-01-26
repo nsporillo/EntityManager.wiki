@@ -1,8 +1,8 @@
 ==  EntityManager  Permissions ==
 |**Permission**|**Description**|
 |entitymanager.admin.alert|Receive in-game admin alerts|
-|entitymanager.interact.<MATERIAL>|Allows player to bypass config for the specific material|
-|entitymanager.interact.potion_<POTION_ID>|Allows a player to bypass config for specific potions|
+|entitymanager.interact.<material>|Allows player to bypass config for the specific material|
+|entitymanager.interact.potion_<[[http://www.planetminecraft.com/blog/15x-potion-id-list/|potion_id]]>|Allows a player to bypass config for specific potions|
 |entitymanager.interact.shoot|Allows player to bypass config if bows are disabled|
 |entitymanager.interact.pvp|Allows player to bypass config if PVP is disabled|
 |entitymanager.interact.trade|Allows player to interact with villagers, if it's blocked in config|
@@ -10,8 +10,9 @@
 |entitymanager.interact.enchant|Allows player to enchant in a enchantment table, if it's blocked in config|
 |entitymanager.interact.anvil|Allows player to enchant items in an anvil, if it's blocked in config|
 |entitymanager.death.keepexp|On death, player will not lose their EXP|
-|entitymanager.create.portal|Allows player to bypass config if portal creation is disabled|
 |entitymanager.death.keepitems|On death, player will not lose their items|
+|entitymanager.create.portal|Allows player to bypass config if portal creation is disabled|
+|entitymanager.spawn.<entitytype>|Allows to player to use a blocked spawn-egg|
 === ** Commands permissions ** ===
 |**Command**|**Permission**|
-|/em reload|entitymanager.reload|
+|/em reload|entitymanager.admin.reload|

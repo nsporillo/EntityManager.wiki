@@ -21,3 +21,4 @@
 === ** Commands permissions ** ===
 |**Command**|**Permission**|
 |/em reload|entitymanager.admin.reload|
+|/em dump|entitymanager.admin.dump|
